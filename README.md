@@ -73,9 +73,6 @@ I'm always open to connecting with developers, collaborating on interesting proj
   <a href="https://www.linkedin.com/in/sanjana-daram/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/sanjana-d7">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </p>
 
 <p align="center">
